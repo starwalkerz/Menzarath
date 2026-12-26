@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this software in research, please cite the repository."
+type: software
+title: "menzarath"
+version: 0.1.0
+date-released: 2026-12-26
+authors:
+  - name: "starwalkerz"
+repository-code: "https://github.com/starwalkerz/menzarath"
+license: MIT
+abstract: >
+  A minimal structural measurement and expression-economy kernel.
+  The software provides modality-neutral structural primitives,
+  descriptive measurements, a power-law Menzerath–Altmann fit,
+  and constrained candidate selection for economical expression.
